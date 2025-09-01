@@ -1,0 +1,41 @@
+{
+  "name": "job-tracker-cli",
+  "version": "1.0.0",
+  "description": "A CLI tool for managing job applications through GitHub Projects integration with dynamic schema fetching",
+  "keywords": ["cli", "job-search", "github-projects", "job-tracker", "career", "applications"],
+  "type": "module",
+  "bin": {
+    "job-track": "bin/job-tracker.js"
+  },
+  "main": "src/index.js",
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    ".env.example"
+  ],
+  "scripts": {
+    "start": "node bin/job-tracker.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PeiChi-Hung/job-tracker-cli.git"
+  },
+  "homepage": "https://github.com/PeiChi-Hung/job-tracker-cli#readme",
+  "bugs": {
+    "url": "https://github.com/PeiChi-Hung/job-tracker-cli/issues"
+  },
+  "author": "PeiChi Hung",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^14.0.0",
+    "dotenv": "^17.2.1",
+    "inquirer": "^12.9.4"
+  },
+  "peerDependencies": {
+    "gh": ">=2.0.0"
+  }
+}
